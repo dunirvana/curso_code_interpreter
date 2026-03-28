@@ -10,6 +10,7 @@ class dataanalytics:
         self.data_backup = self.data
         self.temp_data = pd.DataFrame()
         self.cache = {}
+        print('Olá de novo!')
 
     def getTopChannelByViewers(self, top_n=10):
         result = None
