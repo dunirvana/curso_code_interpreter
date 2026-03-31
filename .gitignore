@@ -5,5 +5,8 @@ __pycache__/
 # Ignorar a pasta do ambiente virtual
 curso_code_interpreter/
 
+# Ignorar a pasta com os arquivos gerados
+respostas/
+
 # Ignorar o arquivo .env
 .env
